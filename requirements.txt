@@ -1,0 +1,6 @@
+Flask==3.0.0
+flask-cors==4.0.0
+pycryptodome==3.20.0
+pymongo==4.6.1
+dnspython==2.5.0
+gunicorn==21.2.0
