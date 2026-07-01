@@ -214,7 +214,7 @@ HTML_CONTENT = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>LenDen Pro — Smart Finance Tracker</title>
+<title>LenDen Karo - A Smart Finance Tracker</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <!-- Disable DevTools Library -->
 <script src="https://cdn.jsdelivr.net/npm/disable-devtool/disable-devtool.min.js"></script>
@@ -614,8 +614,8 @@ html,body{height:100%;background:var(--bg);color:var(--t1);font-family:-apple-sy
   <div class="auth-card">
     <div class="auth-logo">
       <div class="auth-orb-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg></div>
-      <div class="auth-title">LenDen Pro</div>
-      <div class="auth-sub">Smart Finance Tracker</div>
+      <div class="auth-title">LenDen Karo</div>
+      <div class="auth-sub">A Smart Finance Tracker</div>
     </div>
     <div class="auth-tabs">
       <div class="auth-tab active" data-tab="login">Login</div>
@@ -639,7 +639,7 @@ html,body{height:100%;background:var(--bg);color:var(--t1);font-family:-apple-sy
     <div class="auth-form" id="register-form" style="display:none">
       <div class="auth-fg">
         <label class="auth-fl">Full Name</label>
-        <input type="text" class="auth-fi" id="reg-name" placeholder="John Doe" autocomplete="name" style="padding-right:14px">
+        <input type="text" class="auth-fi" id="reg-name" placeholder="ex. Samay Raina" autocomplete="name" style="padding-right:14px">
       </div>
       <div class="auth-fg">
         <label class="auth-fl">Email Address</label>
@@ -676,7 +676,7 @@ html,body{height:100%;background:var(--bg);color:var(--t1);font-family:-apple-sy
   <div id="hdr">
     <div class="brand">
       <div class="brand-orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg></div>
-      <div><div class="app-title">LenDen Pro</div><div class="app-sub" id="hdr-sub">Smart Finance Tracker</div></div>
+      <div><div class="app-title">LenDen Karo</div><div class="app-sub" id="hdr-sub">A Smart Finance Tracker</div></div>
     </div>
     <div class="hacts">
       <button class="hbtn" id="goals-btn" title="Profile & Goals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></button>
@@ -807,23 +807,19 @@ html,body{height:100%;background:var(--bg);color:var(--t1);font-family:-apple-sy
     <div class="social-title">Connect With Us</div>
     <div class="social-sub">Follow for updates, tips & support. We'd love to have you in our community!</div>
     <div class="social-icons-row">
-      <a href="https://instagram.com/" target="_blank" rel="noopener" class="social-ico social-ico-ig" style="text-decoration:none">
+      <a href="https://instagram.com/hackheist.in" target="_blank" rel="noopener" class="social-ico social-ico-ig" style="text-decoration:none">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         <span class="social-ico-label">Instagram</span>
       </a>
-      <a href="https://telegram.org/" target="_blank" rel="noopener" class="social-ico social-ico-tg" style="text-decoration:none">
+      <a href="https://telegram.org/II_HACKHEIST_II" target="_blank" rel="noopener" class="social-ico social-ico-tg" style="text-decoration:none">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.94 4.6l-3.2 14.95c-.24 1.06-.87 1.32-1.76.82l-4.87-3.6-2.35 2.26c-.26.26-.48.48-.98.48l.35-4.96 9.03-8.16c.39-.35-.09-.55-.6-.2L6.62 12.78l-4.8-1.5c-1.04-.32-1.06-1.04.22-1.54l18.74-7.22c.87-.32 1.62.2 1.34 1.54z"/></svg>
         <span class="social-ico-label">Telegram</span>
       </a>
-      <a href="mailto:hello@lendenpro.com" target="_blank" rel="noopener" class="social-ico social-ico-em" style="text-decoration:none">
+      <a href="mailto:officialhackheist@gmail.com" target="_blank" rel="noopener" class="social-ico social-ico-em" style="text-decoration:none">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         <span class="social-ico-label">Email</span>
       </a>
     </div>
-    <div class="social-timer-row">
-      <span>Auto-close in</span>
-      <span class="social-timer-num" id="social-timer">10</span>
-      <span>seconds</span>
     </div>
     <div class="social-timer-bar"><div class="social-timer-fill" id="social-timer-fill"></div></div>
   </div>
@@ -1177,17 +1173,17 @@ function bindT(el){
 
 function shareTxn(id){
   const t=TXN.find(x=>x.id===id);if(!t)return;let msg='';
-  if(t.category==='lent')msg='🤝 *LenDen Pro — Lent Record*\\n\\n💰 Amount: '+fmt(t.amount)+'\\n👤 Person: '+(t.person||'N/A')+'\\n📝 Note: '+t.note+'\\n📅 Date: '+fmtDT(t.date)+(t.returnDate?'\\n⏰ Return By: '+fmtD(t.returnDate+'T00:00:00'):'')+'\\n\\n_Please confirm. — LenDen Pro_';
-  else if(t.category==='returned')msg='✅ *LenDen Pro — Return Received*\\n\\n💰 Amount: '+fmt(t.amount)+'\\n👤 From: '+(t.person||'N/A')+'\\n📝 Note: '+t.note+'\\n📅 Date: '+fmtDT(t.date)+'\\n\\n_Confirming receipt. — LenDen Pro_';
-  else if(t.category==='expenditure')msg='💸 *LenDen Pro — Expense*\\n\\n🗂 Category: '+t.expCategory+'\\n💰 Amount: '+fmt(t.amount)+'\\n📝 Note: '+t.note+'\\n📅 Date: '+fmtDT(t.date)+'\\n\\n_Expense logged in LenDen Pro_';
-  else if(t.category==='investment')msg='📈 *LenDen Pro — Investment*\\n\\n📊 Type: '+t.invType+'\\n💰 Amount: '+fmt(t.amount)+'\\n📝 Note: '+t.note+'\\n📅 Date: '+fmtDT(t.date)+(t.roi?'\\n📉 ROI: '+t.roi+'% p.a.':'')+'\\n\\n_LenDen Pro_';
+  if(t.category==='lent')msg='🤝 *LenDen Karo (lendenkaro.hackheist.in) — Lent Record*\\n\\n💰 Amount: '+fmt(t.amount)+'\\n👤 Person: '+(t.person||'N/A')+'\\n📝 Note: '+t.note+'\\n📅 Date: '+fmtDT(t.date)+(t.returnDate?'\\n⏰ Return By: '+fmtD(t.returnDate+'T00:00:00'):'')+'\\n\\n_Please confirm. — lendenkaro.hackheist.in_';
+  else if(t.category==='returned')msg='✅ *LenDen Karo (lendenkaro.hackheist.in) — Return Received*\\n\\n💰 Amount: '+fmt(t.amount)+'\\n👤 From: '+(t.person||'N/A')+'\\n📝 Note: '+t.note+'\\n📅 Date: '+fmtDT(t.date)+'\\n\\n_Confirming receipt. — lendenkaro.hackheist.in_';
+  else if(t.category==='expenditure')msg='💸 *LenDen Karo (lendenkaro.hackheist.in) — Expense*\\n\\n🗂 Category: '+t.expCategory+'\\n💰 Amount: '+fmt(t.amount)+'\\n📝 Note: '+t.note+'\\n📅 Date: '+fmtDT(t.date)+'\\n\\n_Expense logged in lendenkaro.hackheist.in_';
+  else if(t.category==='investment')msg='📈 *LenDen Karo (lendenkaro.hackheist.in) — Investment*\\n\\n📊 Type: '+t.invType+'\\n💰 Amount: '+fmt(t.amount)+'\\n📝 Note: '+t.note+'\\n📅 Date: '+fmtDT(t.date)+(t.roi?'\\n📉 ROI: '+t.roi+'% p.a.':'')+'\\n\\n_lendenkaro.hackheist.in_';
   if(!msg)return;
   if(navigator.share)navigator.share({title:'LenDen Pro',text:msg}).catch(()=>{});
   else navigator.clipboard.writeText(msg).then(()=>toast('Copied to clipboard!'));
 }
 function shareReport(){
   const s=calcS(TXN);
-  const msg='📊 *LenDen Pro — Finance Summary*\\n\\n💎 Net Balance: '+(s.net<0?'-':'')+fmt(s.net)+'\\n📈 Income: '+fmt(s.income)+'\\n📉 Outflow: '+fmt(s.outflow)+'\\n💸 Expenditure: '+fmt(s.expenditure)+'\\n🤝 Lent: '+fmt(s.lent)+'\\n🔄 Returned: '+fmt(s.returned)+'\\n📊 Investments: '+fmt(s.investment)+'\\n⏳ Pending: '+fmt(s.pending)+'\\n\\n_Generated by LenDen Pro_';
+  const msg='📊 *LenDen Karo (lendenkaro.hackheist.in) — Finance Summary*\\n\\n💎 Net Balance: '+(s.net<0?'-':'')+fmt(s.net)+'\\n📈 Income: '+fmt(s.income)+'\\n📉 Outflow: '+fmt(s.outflow)+'\\n💸 Expenditure: '+fmt(s.expenditure)+'\\n🤝 Lent: '+fmt(s.lent)+'\\n🔄 Returned: '+fmt(s.returned)+'\\n📊 Investments: '+fmt(s.investment)+'\\n⏳ Pending: '+fmt(s.pending)+'\\n\\n_Generated by lendenkaro.hackheist.in_';
   if(navigator.share)navigator.share({title:'LenDen Pro Report',text:msg}).catch(()=>{});
   else navigator.clipboard.writeText(msg).then(()=>toast('Report copied!'));
 }
@@ -1379,7 +1375,7 @@ document.getElementById('pdf-hdr-btn').addEventListener('click',openPdfSheet);
 document.getElementById('pdf-gen').addEventListener('click',()=>{closeSheet('pdf');setTimeout(()=>genPDF(),200)});
 document.getElementById('pdf-share').addEventListener('click',()=>{
   const txns=getPdfTxns();const s=calcS(txns);
-  const msg='📊 *LenDen Pro Report — '+pdfType.toUpperCase()+'*\\nPeriod: '+pdfPeriod+' | Categories: '+[...pdfCats].join(', ')+'\\n\\n💎 Net: '+(s.net<0?'-':'')+fmt(s.net)+'\\n📈 Income: '+fmt(s.income)+'\\n📉 Outflow: '+fmt(s.outflow)+'\\n💸 Exp: '+fmt(s.expenditure)+'\\n📊 Invest: '+fmt(s.investment)+'\\n🤝 Lent: '+fmt(s.lent)+' | 🔄 Returned: '+fmt(s.returned)+'\\n⏳ Pending: '+fmt(s.pending)+'\\n\\n_Generated by LenDen Pro_';
+  const msg='📊 *LenDen Karo (lendenkaro.hackheist.in) Report — '+pdfType.toUpperCase()+'*\\nPeriod: '+pdfPeriod+' | Categories: '+[...pdfCats].join(', ')+'\\n\\n💎 Net: '+(s.net<0?'-':'')+fmt(s.net)+'\\n📈 Income: '+fmt(s.income)+'\\n📉 Outflow: '+fmt(s.outflow)+'\\n💸 Exp: '+fmt(s.expenditure)+'\\n📊 Invest: '+fmt(s.investment)+'\\n🤝 Lent: '+fmt(s.lent)+' | 🔄 Returned: '+fmt(s.returned)+'\\n⏳ Pending: '+fmt(s.pending)+'\\n\\n_Generated by lendenkaro.hackheist.in_';
   if(navigator.share)navigator.share({title:'LenDen Pro',text:msg}).catch(()=>{});else navigator.clipboard.writeText(msg).then(()=>toast('Report copied!'));
 });
 
@@ -1657,7 +1653,7 @@ function renderAll(){
 
 document.getElementById('login-btn').addEventListener('click',doLogin);
 document.getElementById('reg-btn').addEventListener('click',doRegister);
-document.getElementById('logout-btn').addEventListener('click',()=>{if(confirm('Logout from LenDen Pro?'))doLogout()});
+document.getElementById('logout-btn').addEventListener('click',()=>{if(confirm('Logout from LenDen Karo?'))doLogout()});
 document.querySelectorAll('.auth-tab').forEach(tab=>{
   tab.addEventListener('click',()=>{
     document.querySelectorAll('.auth-tab').forEach(t=>t.classList.remove('active'));
